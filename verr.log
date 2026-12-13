@@ -1,0 +1,5 @@
+%Error-BADVLTPRAGMA: tb/tb_cdc.sv:2:1: Unknown verilator comment: '/*verilator and Icarus (same rules as Project 14: no classes, no*/'
+    2 | /*verilator and Icarus (same rules as Project 14: no classes, no*/
+      | ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                     ... For error description see https://verilator.org/warn/BADVLTPRAGMA?v=5.054
+%Error: Exiting due to 1 error(s)

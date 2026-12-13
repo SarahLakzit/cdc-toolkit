@@ -1,0 +1,5 @@
+obj_dir/
+sim_iv
+__pycache__/
+*.vcd
+results/*.log
